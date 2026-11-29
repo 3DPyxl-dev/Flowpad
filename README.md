@@ -1,4 +1,21 @@
+<p align="center">
+  <img src="Flowpad%20App%20Logo%20Lockup.png" width="650" alt="Flowpad Logo">
+</p>
 
+<h3 align="center">Your everyday Notepad. Reimagined.</h3>
+
+<p align="center">
+  A better place to write.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-1.0.0-blue">
+  <img src="https://img.shields.io/badge/platform-Windows-0078D4">
+  <img src="https://img.shields.io/badge/built%20with-Rust-orange">
+  <img src="https://img.shields.io/badge/price-Free-success">
+</p>
+
+---
 
 # 📝 Flowpad
 
