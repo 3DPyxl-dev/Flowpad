@@ -6,7 +6,7 @@ Flowpad 1.0.0 is a Windows text editor built with Rust, Tauri 2, React, TypeScri
 
 [Download Flowpad 1.0.0 for Windows x64](docs/downloads/Flowpad_1.0.0_x64-setup.exe?raw=true)
 
-![Flowpad editing a lakeshore packing list in its dark blue writing area](docs/assets/editor.png)
+[Flowpad editing a lakeshore packing list in its dark blue writing area](docs/assets/editor.png)
 
 ## What you can do with Flowpad
 
