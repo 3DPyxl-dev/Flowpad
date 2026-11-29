@@ -1,40 +1,154 @@
-# Flowpad
+https://cdn.discordapp.com/attachments/1576092971990913108/1576675939172093982/Flowpad_App_Logo_Lockup.png?ex=6b0dc965&is=6b0c77e5&hm=9ac1427821d15b6b7b5f25bc5295e44df2ad4aa26a81b00e57d5e2e90a3623a6
+
+# 📝 Flowpad
+
+### Your everyday Notepad. Reimagined.
 
 **A better place to write.**
 
-Flowpad 1.0.0 is a Windows text editor built with Rust, Tauri 2, React, TypeScript, CodeMirror 6, Motion and Lucide. The editor, preview, sound synthesis and recovery storage run locally. Open a plain-text file, start typing in an untitled tab, or choose **File → Quick note** to keep a note in the local workspace.
+Flowpad is a free, modern alternative to Windows Notepad, rebuilt with Rust to deliver a clean, responsive, and satisfying writing experience.
 
-[Download Flowpad 1.0.0 for Windows x64](docs/downloads/Flowpad_1.0.0_x64-setup.exe?raw=true)
+Everything you love about traditional Notepad, with a sleek dark-blue interface, smooth animations, useful new features, and no unnecessary clutter.
 
-[Flowpad editing a lakeshore packing list in its dark blue writing area](docs/assets/editor.png)
+No accounts. No subscriptions. No distractions.
 
-## What you can do with Flowpad
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4)
+![Rust](https://img.shields.io/badge/built%20with-Rust-orange)
+![Offline](https://img.shields.io/badge/offline-supported-success)
+![Price](https://img.shields.io/badge/price-free-success)
 
-| When you want to | Use |
+## 📥 Download
+
+**[Download Flowpad 1.0.0 for Windows](docs/downloads/Flowpad_1.0.0_x64-setup.exe?raw=true)**
+
+Available for Windows x64.
+
+Simply download, install, and start writing.
+
+---
+
+## ✨ Meet Flowpad
+
+![Flowpad Editor](docs/assets/editor.png)
+
+Flowpad takes the simplicity of Windows Notepad and gives it a modern upgrade.
+
+Whether you're writing notes, saving ideas, editing text files, drafting lyrics, or simply making a quick to-do list, Flowpad gives you a beautiful space to do it.
+
+## 🚀 Features
+
+| Feature | Description |
 | --- | --- |
-| Capture a thought without picking a folder | **File → Quick note** |
-| Get back to a draft after restarting | Session recovery with cursor and scroll restoration |
-| Write without the menus and tabs | **F11** for focus mode |
-| Read a formatted draft beside its source | **View → Markdown preview** |
-| Find a tool without remembering its shortcut | **Ctrl+Shift+P** for the command palette |
-| Check length and reading time | Click the word count in the status bar |
+| 🎨 Modern Design | A sleek dark-blue interface with minimal distractions. |
+| ✨ Smooth Animations | Polished transitions and satisfying interactions. |
+| 📝 Responsive Typing | A smooth, customizable writing experience. |
+| 📑 Multiple Tabs | Work on multiple documents at once. |
+| 💾 Automatic Recovery | Recover unfinished documents after restarting. |
+| ⚡ Quick Notes | Capture thoughts without creating a file. |
+| 🎯 Focus Mode | Hide distractions and concentrate on writing. |
+| 🔍 Find & Replace | Quickly search and edit your documents. |
+| 📄 Markdown Preview | View formatted Markdown beside your text. |
+| 🎵 Typing Sounds | Optional satisfying typing sound effects. |
+| 📊 Writing Statistics | Track words, characters, and reading time. |
+| ⌨️ Command Palette | Quickly access commands and tools. |
+| 🔒 Offline & Private | Your documents and preferences stay on your device. |
 
-## Installation
+## 💙 Why Flowpad?
 
-Run the Windows setup program in `src-tauri/target/release/bundle/nsis/`. The installer registers Flowpad as an available editor and creates its Start menu entry. Windows manages the default application. Right-click a text file, select **Open with → Choose another app → Flowpad → Always**. Remove Flowpad through Windows **Settings → Apps → Installed apps**.
+Windows Notepad is simple. That's what makes it great.
 
-The standalone application is `src-tauri/target/release/flowpad.exe`. Windows needs the Microsoft Edge WebView2 Evergreen Runtime. Install the runtime first on offline systems that lack it. The app itself needs no network connection. This build is unsigned.
+Flowpad keeps that simplicity while improving the overall experience.
 
-## Development
+- Modern, minimalistic design.
+- Built with Rust and Tauri.
+- Smooth and satisfying animations.
+- Customizable writing experience.
+- No unnecessary dashboards or complicated tools.
+- No account or internet connection required.
 
-Install Node.js 24 or newer, npm, the stable Rust MSVC toolchain, Visual Studio C++ Build Tools with the Windows SDK, and WebView2. From the project directory:
+Flowpad isn't trying to become another complicated productivity app.
+
+**It's simply a better Notepad.**
+
+## 💻 Installation
+
+1. Download the latest Windows installer.
+2. Run the setup file.
+3. Open Flowpad from your Start menu.
+4. Start writing!
+
+### Make Flowpad your default Notepad
+
+1. Right-click any `.txt` file.
+2. Select **Open with → Choose another app**.
+3. Select **Flowpad**.
+4. Choose **Always**.
+
+Flowpad can now open your text files by default, without removing the original Windows Notepad.
+
+**Note:** Flowpad 1.0.0 is currently unsigned, so Windows may display a security warning. Microsoft Edge WebView2 Runtime is required.
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| Ctrl + Shift + P | Command palette |
+| Ctrl + H | Find and replace |
+| F11 | Focus mode |
+| Click word count | Document statistics |
+
+## 🔐 Your Text. Your Device.
+
+Flowpad is designed to work entirely offline.
+
+Your documents, quick notes, preferences, and recovery data are stored locally. No account is required, and your writing is not uploaded to a cloud service.
+
+Automatic disk saving is optional, and Flowpad checks for external file changes before overwriting existing documents.
+
+## 🛠️ Built With
+
+Flowpad combines native Rust functionality with modern interface technologies.
+
+- **Rust** — Native backend and file management.
+- **Tauri 2** — Desktop application framework.
+- **React** — User interface.
+- **TypeScript** — Application logic.
+- **CodeMirror 6** — Text editing engine.
+- **Motion** — Smooth interface animations.
+- **Lucide** — Clean, modern icons.
+
+## 👨‍💻 Development
+
+### Requirements
+
+- Node.js 24 or newer
+- npm
+- Rust stable MSVC toolchain
+- Visual Studio C++ Build Tools
+- Windows SDK
+- Microsoft Edge WebView2 Runtime
+
+### Run Locally
 
 ```powershell
 npm ci
 npm run tauri -- dev
 ```
 
-Use `npm run dev` for the browser UI alone. Native file dialogs, file access and window controls require the desktop host.
+### Build for Windows
+
+```powershell
+npm run tauri -- build --bundles nsis
+```
+
+The generated installer can be found in:
+
+```
+src-tauri/target/release/bundle/nsis/
+```
+
+### Testing
 
 ```powershell
 npm run lint
@@ -42,25 +156,41 @@ npm run typecheck
 npm test
 cargo test --manifest-path src-tauri/Cargo.toml
 npm run build
-npm run tauri -- build --bundles nsis
 ```
 
-The Playwright test uses locally installed Microsoft Edge. With Flowpad closed, run `node tests/native-smoke.mjs` after building to exercise the release executable with temporary files and a separate WebView2 profile. The first build downloads dependencies and installer tooling. The release command generates both the executable and the installer.
+After building, close Flowpad and run the native smoke test:
 
-## Editing and recovery
+```powershell
+node tests/native-smoke.mjs
+```
 
-- Use **Ctrl+Shift+P** to find a command, **F11** to focus, **Ctrl+H** to replace, or click the word count for document statistics.
-- File → Recent documents opens previously selected paths. Drop files onto the window or pass one or more filenames to the executable. A second invocation forwards files to the running window.
-- Each open tab has its own editing history. Session snapshots preserve text, cursor position and vertical scroll. Undo history lasts for the running session.
-- Recovery writes are debounced into local IndexedDB. Closing the window flushes the session. An abrupt termination can lose the latest edits within the configured recovery interval. Disabling session restoration still retains modified documents and quick notes.
-- Saving an existing file verifies its content hash and replaces it through a temporary file in the same directory. If another application modifies the original, Flowpad reports the conflict. Use Save As to select another path or explicitly confirm replacement. Automatic disk saves are opt-in.
-- Files support UTF-8 with or without a byte-order mark and UTF-16 LE/BE with a byte-order mark. Mixed line endings are normalized on save. Full documents are held in memory. This editor is intended for ordinary text files rather than multi-gigabyte logs.
-- Markdown preview displays local text. Embedded HTML and remote images are excluded. Sound synthesis, font choices and all preferences are local to the Windows profile.
+## 📋 Technical Notes
 
+- Supports UTF-8 and BOM-marked UTF-16 text files.
+- Restores document text, cursor position, and scroll position.
+- Protects against accidental overwriting of externally modified files.
+- Recovery snapshots are saved locally using IndexedDB.
+- Unexpected termination may lose edits made within the latest recovery interval.
+- Designed for everyday text editing rather than multi-gigabyte files.
 
+## 🌐 Project Website
 
-## Project website
+The official Flowpad website is located in the `docs/` directory and can be hosted using GitHub Pages.
 
-The GitHub Pages site is in `docs/`. To publish it, push this project to your GitHub repository, open **Settings → Pages**, choose **Deploy from a branch**, and select the branch containing this README and the **/docs** folder. GitHub displays the site URL after deployment. The page uses relative links and includes the installer so the download works under a repository subpath.
+## 📦 Current Release
 
-For a new release, replace the installer in `docs/downloads/` and update its filename, version, and size on the page and in this README.
+**Flowpad 1.0.0**
+
+The beginning of a better everyday writing experience.
+
+Have a suggestion, found a bug, or want to request a feature? Open an issue on this repository.
+
+---
+
+**Flowpad**
+
+Your everyday Notepad. Reimagined.
+
+*Simple. Smooth. Yours.*
+
+Made with Rust. Built for everyday use.
